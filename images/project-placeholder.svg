@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <!-- Background -->
+  <rect width="400" height="300" fill="#0A3D62"/>
+  
+  <!-- Website mockup -->
+  <rect x="50" y="50" width="300" height="200" rx="10" fill="#FFFFFF"/>
+  
+  <!-- Header -->
+  <rect x="60" y="60" width="280" height="40" fill="#f8f9fa"/>
+  <circle cx="80" cy="80" r="5" fill="#E67E22"/>
+  <circle cx="100" cy="80" r="5" fill="#2F3542"/>
+  <circle cx="120" cy="80" r="5" fill="#0A3D62"/>
+  
+  <!-- Content area -->
+  <rect x="70" y="120" width="100" height="10" fill="#DDE0E4"/>
+  <rect x="70" y="140" width="150" height="10" fill="#DDE0E4"/>
+  <rect x="70" y="160" width="120" height="10" fill="#DDE0E4"/>
+  
+  <!-- Button -->
+  <rect x="70" y="190" width="80" height="25" rx="12" fill="#E67E22"/>
+  
+  <!-- Side image placeholder -->
+  <rect x="250" y="120" width="80" height="80" fill="#f8f9fa"/>
+  
+  <!-- Altaza badge -->
+  <text x="200" y="270" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Projeto Altaza</text>
+</svg>
+

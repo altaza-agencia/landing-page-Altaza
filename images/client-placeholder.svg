@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <!-- Background circle -->
+  <circle cx="60" cy="60" r="60" fill="#f8f9fa"/>
+  
+  <!-- Person icon -->
+  <circle cx="60" cy="45" r="20" fill="#0A3D62"/>
+  <path d="M 30 90 Q 30 70 60 70 Q 90 70 90 90 L 90 120 L 30 120 Z" fill="#2F3542"/>
+  
+  <!-- Border -->
+  <circle cx="60" cy="60" r="58" fill="none" stroke="#DDE0E4" stroke-width="2"/>
+</svg>
+
